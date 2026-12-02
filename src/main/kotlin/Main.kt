@@ -1,8 +1,8 @@
-import days.Day1
+import days.Day2
 
 fun main() {
-    val day1 = Day1()
+    val day = Day2()
 
-    println(day1.part1())
-    println(day1.part2())
+    println(day.part1())
+    println(day.part2())
 }
