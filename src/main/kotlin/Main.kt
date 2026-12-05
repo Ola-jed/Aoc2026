@@ -1,8 +1,12 @@
-import days.Day4
+import days.Day5
 
 fun main() {
-    val day = Day4()
+    val day = Day5()
 
-    println(day.part1())
-    println(day.part2())
+    try {
+        println(day.part1())
+        println(day.part2())
+    } catch ( e : Exception) {
+        e.printStackTrace()
+    }
 }
