@@ -11,6 +11,6 @@ object Utils {
     }
 
     fun getInputAsLinesNoTrim(day: Int): List<String> {
-        return getInput(day).split("\n").filter { it.isNotBlank() }
+        return getInput(day).split("\n")
     }
 }
