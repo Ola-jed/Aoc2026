@@ -1,7 +1,7 @@
-import days.Day10
+import days.Day11
 
 fun main() {
-    val day = Day10()
+    val day = Day11()
 
     try {
         println(day.part1())
